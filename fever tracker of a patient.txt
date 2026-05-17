@@ -1,0 +1,27 @@
+/* fever tracker of a patient*/
+#include<stdio.h>
+struct patient_record{
+    int patientID;
+    char bloodGroup[5];
+    float temperature;
+};
+int main()
+{
+    struct patient_record p1;
+    printf("---enter patient details---\n");
+    printf("enter patient id:");
+    scanf("%d",&p1.patientID);
+    printf("enter patient blood group:");
+    scanf("%s",p1.bloodGroup);
+    printf("enter patient temperature :");
+    scanf("%f",&p1.temperature);
+    printf("\n---MEDICAL REPORT---\n");
+    printf("patient id:%d\n",p1.patientID);
+    printf("patient blood group:%s\n",p1.bloodGroup);
+    printf("patient temperature:%f\n",p1.temperature);
+    if(p1.temperature>98.6)
+    printf("patient has fever\n");
+    else 
+    printf("patient has normal temperature\n ");
+    return 0;
+}
